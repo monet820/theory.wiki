@@ -1,6 +1,4 @@
-Welcome to the theory wiki!
-1. First page! wohhoo
-
+Welcome to the wiki!
 
 ##### Table of Contents  
 [Headers](#headers)  
